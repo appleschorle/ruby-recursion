@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
-class MyFib
-  def fibs(n)
+module MyFib
+  def self.fibs(n)
     return [] if n.zero?
     return [0] if n == 1
     return [0, 1] if n == 2
@@ -13,7 +13,7 @@ class MyFib
     fib
   end
 
-  def fibs_rec(n)
+  def self.fibs_rec(n)
     return [] if n.zero?
     return [0] if n == 1
     return [0, 1] if n == 2
